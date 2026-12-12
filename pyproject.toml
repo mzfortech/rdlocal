@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "BSD-3-Clause"
 license-files = ["LICENSE"]
-authors = [{ name = "Model Zero for Technological Solutions", email = "hello@mzfortech.com" }]
+authors = [{ name = "Model Zero (MZ)", email = "hello@mzfortech.com" }]
 keywords = ["regression discontinuity", "causal inference", "econometrics", "local polynomial", "bias correction", "bandwidth selection", "manipulation test"]
 classifiers = [
     "Development Status :: 3 - Alpha",
