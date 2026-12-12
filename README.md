@@ -62,6 +62,12 @@ Bug reports and research-based contributions are welcome. See [`CONTRIBUTING.md`
 An independent clean-room implementation written from the papers listed in `CLEANROOM.md`.  It is not
 affiliated with, endorsed by, or derived from the authors' `rdpackages` software.
 
+## About
+
+rdlocal is built by [Model Zero (MZ)](https://www.mzfortech.com). Read the
+[announcement](https://www.mzfortech.com/news/introducing-rdlocal). To cite the library, use
+[`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub.
+
 ## Citations
 
 * Calonico, Cattaneo, Titiunik (2014), Econometrica 82(6): 2295-2326.

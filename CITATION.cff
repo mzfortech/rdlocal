@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use rdlocal in your research, please cite it."
+title: "rdlocal: regression discontinuity estimation in Python"
+type: software
+authors:
+  - name: "Model Zero (MZ)"
+    email: hello@mzfortech.com
+    website: "https://www.mzfortech.com"
+version: 0.1.1
+date-released: "2026-11-06"
+license: BSD-3-Clause
+repository-code: "https://github.com/mzfortech/rdlocal"
+url: "https://rdlocal.readthedocs.io/en/latest/"
+keywords:
+  - regression discontinuity
+  - causal inference
